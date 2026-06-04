@@ -18,23 +18,23 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "StytchConsumerFramework",
-            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0-RC1/StytchConsumerSDK.xcframework.zip",
-            checksum: "8cb14318cea0b785294683fd83e24b721999e14f4fd53329375bd991fafc2635"
+            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0/StytchConsumerSDK.xcframework.zip",
+            checksum: "4a52b93a985ad315c1e6862bfcc733d5884c6e36bcead4cb87577c697c245d4e"
         ),
         .binaryTarget(
             name: "StytchB2BFramework",
-            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0-RC1/StytchB2BSDK.xcframework.zip",
-            checksum: "29dfd3fe162398ce09ab28b86f27cbc1803de6de5acb9e36990ee5bc03c64f57"
+            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0/StytchB2BSDK.xcframework.zip",
+            checksum: "29027eccf954e1b8be32aea7300f5f4ce1f919bfc8c3dfe01f4bf2b063ba8c95"
         ),
         .binaryTarget(
             name: "StytchSwiftUtilsFramework",
-            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0-RC1/StytchSwiftUtils.xcframework.zip",
-            checksum: "f5a04a779df2a5d881bea0269867829506b19d8a50f8eb5b6e8804dcf6f49a8c"
+            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0/StytchSwiftUtils.xcframework.zip",
+            checksum: "beae3125d7684c66090427754c9decff088bb39bb0d76aa6f7c9ebd5c9afdbb8"
         ),
         .binaryTarget(
             name: "StytchSharedFramework",
-            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0-RC1/StytchSharedSDK.xcframework.zip",
-            checksum: "ff0862c840204ba0db0ab4fb2acbde8f23949b6f84ef309f037926d45dca4f89"
+            url: "https://github.com/stytchauth/stytch-ios-sdk/releases/download/1.1.0/StytchSharedSDK.xcframework.zip",
+            checksum: "c728e36a5c72c18b129254044d3036d6dd399bfac9d74c2370624c2c6ff2dbd5"
         ),
         .target(
             name: "StytchConsumerTarget",
